@@ -1,4 +1,4 @@
-# mpml-spark
+# spark-parallel-ml
 
 Two machine learning algorithms parallelized with Spark RDDs in PySpark: logistic regression and K-Means. University project for the course Massively Parallel Machine Learning, Universidad Politécnica de Madrid, 2026.
 
