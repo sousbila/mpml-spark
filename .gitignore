@@ -1,0 +1,11 @@
+# Datasets
+p1-logistic-regression/data/
+mnist_0.5M.csv
+botnet_*.csv
+
+# Output written by the P2 notebooks
+p2-kmeans/notebooks/results/
+
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
